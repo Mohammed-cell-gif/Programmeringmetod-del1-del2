@@ -1,0 +1,14 @@
+C:\GitHub\Programmeringmetod-del1-del2\bin\Debug\net9.0\Programmeringmetod-del1-del2.exe
+C:\GitHub\Programmeringmetod-del1-del2\bin\Debug\net9.0\Programmeringmetod-del1-del2.deps.json
+C:\GitHub\Programmeringmetod-del1-del2\bin\Debug\net9.0\Programmeringmetod-del1-del2.runtimeconfig.json
+C:\GitHub\Programmeringmetod-del1-del2\bin\Debug\net9.0\Programmeringmetod-del1-del2.dll
+C:\GitHub\Programmeringmetod-del1-del2\bin\Debug\net9.0\Programmeringmetod-del1-del2.pdb
+C:\GitHub\Programmeringmetod-del1-del2\obj\Debug\net9.0\Programmeringmetod-del1-del2.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitHub\Programmeringmetod-del1-del2\obj\Debug\net9.0\Programmeringmetod-del1-del2.AssemblyInfoInputs.cache
+C:\GitHub\Programmeringmetod-del1-del2\obj\Debug\net9.0\Programmeringmetod-del1-del2.AssemblyInfo.cs
+C:\GitHub\Programmeringmetod-del1-del2\obj\Debug\net9.0\Programmeringmetod-del1-del2.csproj.CoreCompileInputs.cache
+C:\GitHub\Programmeringmetod-del1-del2\obj\Debug\net9.0\Programmeringmetod-del1-del2.dll
+C:\GitHub\Programmeringmetod-del1-del2\obj\Debug\net9.0\refint\Programmeringmetod-del1-del2.dll
+C:\GitHub\Programmeringmetod-del1-del2\obj\Debug\net9.0\Programmeringmetod-del1-del2.pdb
+C:\GitHub\Programmeringmetod-del1-del2\obj\Debug\net9.0\Programmeringmetod-del1-del2.genruntimeconfig.cache
+C:\GitHub\Programmeringmetod-del1-del2\obj\Debug\net9.0\ref\Programmeringmetod-del1-del2.dll
